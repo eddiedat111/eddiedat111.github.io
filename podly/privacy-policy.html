@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Podly: Earbuds Battery Widget</title>
+  <style>
+    :root {
+      --bg: #0b0b0f;
+      --surface: #14141a;
+      --border: #23232c;
+      --text: #f3f6fc;
+      --muted: #9a9aa5;
+      --accent: #4fd1c5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      border: 1px solid rgba(79, 209, 197, 0.45);
+      border-radius: 6px;
+      padding: 3px 8px;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      color: var(--text);
+    }
+    p { margin: 0 0 10px; color: var(--muted); }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+      color: var(--muted);
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text); font-weight: 600; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      color: var(--text);
+      background: #1c1c24;
+      padding: 1px 6px;
+      border-radius: 5px;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="tag">Privacy Policy</span>
+      <h1>Podly: Earbuds Battery Widget</h1>
+      <p class="meta">Publisher: Tiny Soft &middot; Package: <code>com.tinysoft.earbudswidget</code> &middot; Effective date: January 2027</p>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Podly helps you check live battery levels for wireless earbuds, adjust a 9-band equalizer, update a home screen widget, and locate nearby earbuds using Bluetooth signal strength. Tiny Soft does not operate accounts or collect your personal files, contacts, or audio recordings.</p>
+    </section>
+
+    <section>
+      <h2>Permissions we request and why</h2>
+      <ul>
+        <li><strong>Bluetooth Connect (<code>BLUETOOTH_CONNECT</code>):</strong> Reads battery percentages reported by connected earbuds and detects when your earbuds connect so saved EQ presets can be applied.</li>
+        <li><strong>Bluetooth Scan (<code>BLUETOOTH_SCAN</code>):</strong> Reads nearby Bluetooth Low Energy (BLE) advertisement packets locally on your phone to decode split left/right/case battery levels and estimate proximity in the Finder tab. On Android 12+, this permission is declared with <code>neverForLocation</code>.</li>
+        <li><strong>Connected Device Foreground Service (<code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>):</strong> Keeps your notification and home screen widget updated while earbuds are connected.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Shows the live battery monitor notification and optional low-battery alerts.</li>
+        <li><strong>Coarse Location (<code>ACCESS_COARSE_LOCATION</code>, optional):</strong> Requested only if you choose to enable last-seen Finder history on compatible devices. Podly does not track your continuous GPS location.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data stored on your device</h2>
+      <p>Your active EQ preset, custom 9-band curve, per-earbud auto-switch mappings (Bluetooth MAC address and device name), widget appearance, ad frequency-cap timestamps, and recent battery/last-seen records are stored locally on your device using Android DataStore. Tiny Soft does not upload this data to our own servers.</p>
+    </section>
+
+    <section>
+      <h2>Third-party services</h2>
+      <ul>
+        <li><strong>Google AdMob:</strong> Free users may see capped ads (up to 1 App Open ad per 24 hours on direct app launches, a compact native ad in the EQ tab, and optional rewarded video ads to unlock a 24-hour trial). AdMob may collect your device advertising ID, IP address, app interaction events, and diagnostics to serve and measure ads. Pro Lifetime removes all ads. Review <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a> and manage ad preferences in your Android device settings under <em>Google &gt; Ads</em>.</li>
+        <li><strong>Google Play Billing:</strong> One-time purchases for <code>pro_lifetime</code> are processed directly by Google Play. Tiny Soft receives only purchase entitlement status and acknowledgement tokens, never your card or bank details.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data retention and deletion</h2>
+      <p>Because Podly stores your settings and history locally on your phone, you can delete all app data at any time by clearing storage in Android Settings or uninstalling Podly. For advertising data controlled by Google, use your Android advertising ID reset or deletion controls.</p>
+    </section>
+
+    <section>
+      <h2>Children's privacy</h2>
+      <p>Podly is a general utility app not directed at children under 13. We do not knowingly collect personal information from children.</p>
+    </section>
+
+    <section>
+      <h2>Changes and contact</h2>
+      <p>We may update this policy when adding features or meeting Google Play requirements. Any update will be posted on this page with a revised effective date.</p>
+      <p>Questions about privacy? Email <a href="mailto:dat.gianghoang6868@gmail.com">dat.gianghoang6868@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2027 Tiny Soft. Podly is an independent utility app and is not affiliated with any earbud manufacturer.
+    </footer>
+  </main>
+</body>
+</html>
